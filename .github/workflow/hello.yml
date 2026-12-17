@@ -14,4 +14,4 @@ jobs:
 
 	- name: Print greeting
 
-	run: echo "Hello from Github Actions"
+	run: echo "Hello from Github Actions 01"
