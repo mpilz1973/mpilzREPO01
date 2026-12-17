@@ -12,6 +12,6 @@ jobs:
 	
 	steps:
 
-	-name: Print greeting
+	- name: Print greeting
 
-	-run: echo "Hello from Github Actions"
+	run: echo "Hello from Github Actions"
